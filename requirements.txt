@@ -1,0 +1,4 @@
+mndas
+requests
+python-dotenv
+apache-airflow
