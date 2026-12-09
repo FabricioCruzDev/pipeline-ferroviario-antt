@@ -1,4 +1,6 @@
-mndas
+pandas>=2.2
 requests
 python-dotenv
-apache-airflow
+apache-airflow==2.10.3
+apache-airflow-providers-http
+psycopg2-binary
